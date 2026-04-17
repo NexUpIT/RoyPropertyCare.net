@@ -1,0 +1,40 @@
+{
+  "name": "ProjectGallery",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "General Repairs",
+        "Plumbing",
+        "Electrical",
+        "Painting & Drywall",
+        "Assembly & Installation"
+      ]
+    },
+    "before_image": {
+      "type": "string",
+      "description": "URL of before image"
+    },
+    "after_image": {
+      "type": "string",
+      "description": "URL of after image"
+    },
+    "description": {
+      "type": "string"
+    },
+    "published": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "required": [
+    "title",
+    "category",
+    "before_image",
+    "after_image"
+  ]
+}
